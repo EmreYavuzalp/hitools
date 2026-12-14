@@ -1,0 +1,7 @@
+# Kurulum dosyaları (~144 MB, GitHub 100 MB sınırını aşıyor)
+*.exe
+*.zip
+*.msi
+
+# Loglar / geçici dosyalar
+*.log
